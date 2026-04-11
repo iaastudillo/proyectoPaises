@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, input, output } from '@angular/core';
 
 @Component({
   selector: 'country-search-input',
@@ -6,7 +6,9 @@ import { Component } from '@angular/core';
   templateUrl: './country-search-input.component.html',
 })
 export class CountrySearchInputComponent {
-  onSearch(value: string) {
-    console.log(value);
-  }
+  value = output<string>();
+  placeholder = input('Buscar');
+  // onSearch(value: string) {
+  //   this.value.emit(value);
+  // }
 }

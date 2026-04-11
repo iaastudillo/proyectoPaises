@@ -1,0 +1,10 @@
+import { Component } from '@angular/core';
+import { CountryListComponent } from '../../components/country-list.component/country-list.component';
+import { CountrySearchInputComponent } from '../../components/country-search-input.component/country-search-input.component';
+
+@Component({
+  selector: 'by-country-page',
+  imports: [CountryListComponent, CountrySearchInputComponent],
+  templateUrl: './by-country-page.component.html',
+})
+export class ByCountryPageComponent {}
